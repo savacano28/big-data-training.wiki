@@ -11,4 +11,4 @@ Something like a good idea for a project
 
 **To think**
 
-Something like a problems or if we going to use another fw, library or language? 
+Something like a problem or if we going to use another fw, library or language? 

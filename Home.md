@@ -3,8 +3,8 @@ Here we're going to share some information about our projects like articles, pro
 
 **To read**
 
-https://towardsdatascience.com/5-spark-best-practices-61587a35ac15
-https://sparkbyexamples.com/
+https://towardsdatascience.com/5-spark-best-practices-61587a35ac15<br />
+https://sparkbyexamples.com/<br />
 
 **To make**
 
